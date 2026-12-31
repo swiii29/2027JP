@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Journey With JP ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="stars"></div>
+  <div id="flash"></div>
+  <div id="particles"></div>
+
+  <header class="topbar">
+    <span>✦ A JOURNEY WITH JP ✦</span>
+    <span id="sceneNumber">01 / 07</span>
+  </header>
+
+  <main id="world">
+
+    <!-- POND -->
+    <section id="pond" class="scene active">
+      <div class="scene-content">
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <h1>Some journeys begin<br>with a single ripple...</h1>
+        <p class="instruction">Touch anywhere on the water.</p>
+        <div class="water-hint">✧ CLICK THE POND ✧</div>
+      </div>
+    </section>
+
+    <!-- RIBBON -->
+    <section id="ribbon" class="scene">
+      <div class="scene-content">
+        <p class="eyebrow">THE GRAND INAUGURATION</p>
+        <h1>A new journey<br>begins here.</h1>
+        <div class="ribbon-wrap">
+          <div class="ribbon"></div>
+          <div class="scissors">✂</div>
+        </div>
+        <button id="cutRibbon" class="gold-btn">CUT THE RIBBON ✂</button>
+      </div>
+    </section>
+
+    <!-- BOAT -->
+    <section id="boat" class="scene">
+      <div class="scene-content">
+        <p class="eyebrow">OUR LITTLE ADVENTURE</p>
+        <h1>Shall we sail<br>together?</h1>
+        <div class="boat-art">⛵</div>
+        <p class="instruction">The boat is taking us somewhere...</p>
+        <button id="reachCoast" class="gold-btn">SAIL FORWARD →</button>
+      </div>
+    </section>
+
+    <!-- AIRPORT -->
+    <section id="airport" class="scene">
+      <div class="scene-content">
+        <p class="eyebrow">NEXT DESTINATION: THE SKY</p>
+        <h1>Airport express<br>is ready!</h1>
+        <div class="cab">🚕</div>
+        <p class="instruction">Your cab is taking you to the airport.</p>
+        <button id="airportArrival" class="gold-btn">ARRIVE AT AIRPORT</button>
+      </div>
+    </section>
+
+    <!-- SPACE -->
+    <section id="space" class="scene">
+      <div class="scene-content">
+        <p class="eyebrow">BEYOND THE SKY</p>
+        <h1>There is a whole<br>universe waiting.</h1>
+        <div class="planet">🌎</div>
+        <p class="instruction">Where should we go now?</p>
+        <div class="choice-row">
+          <button id="moonChoice" class="gold-btn">LAND ON MOON 🌙</button>
+          <button id="earthChoice" class="outline-btn">THROW ME BACK TO EARTH 🌍</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOON -->
+    <section id="moon" class="scene">
+      <div class="scene-content">
+        <p class="eyebrow">A LITTLE PLACE BEYOND EARTH</p>
+        <h1>Welcome to the Moon.</h1>
+        <div class="moon-rock">🌙</div>
+        <p class="instruction">Careful... gravity works differently here!</p>
+        <button id="stabilize" class="gold-btn">ACCEPT MESSAGE 4 ✨</button>
+      </div>
+    </section>
+
+    <!-- DINNER -->
+    <section id="dinner" class="scene">
+      <div class="scene-content dinner-content">
+        <p class="eyebrow">A DINNER DATE ABOVE THE EARTH</p>
+        <h1>Tonight's little feast 🍽️</h1>
+        <p>Choose whatever you would love to have.</p>
+
+        <div id="menu" class="menu">
+          <label><input type="checkbox" value="Paneer Tikka"> Paneer Tikka <span>₹220</span></label>
+          <label><input type="checkbox" value="Italian Pizza"> Italian Pizza <span>₹350</span></label>
+          <label><input type="checkbox" value="White Sauce Pasta"> White Sauce Pasta <span>₹280</span></label>
+          <label><input type="checkbox" value="Veg Biryani"> Veg Biryani <span>₹250</span></label>
+          <label><input type="checkbox" value="Chocolate Brownie"> Chocolate Brownie <span>₹160</span></label>
+          <label><input type="checkbox" value="Cold Coffee"> Cold Coffee <span>₹140</span></label>
+        </div>
+
+        <p id="orderText">Your table is waiting...</p>
+        <button id="serveFood" class="gold-btn">SERVE MY FOOD 🍽️</button>
+
+        <div id="diningTable" class="dining-table hidden">
+          <div class="table-top">🕯️ 🌹 🍽️</div>
+          <p id="servedItems"></p>
+        </div>
+
+        <div id="partnerSection" class="hidden">
+          <h2>Who are we inviting?</h2>
+          <button id="invitePartner" class="gold-btn">OMSWWI NAVADIA ❤️</button>
+        </div>
+
+        <button id="finishDinner" class="gold-btn hidden">FINISH OUR DINNER</button>
+      </div>
+    </section>
+
+    <!-- TEMPLE -->
+    <section id="temple" class="scene">
+      <div class="scene-content temple-content">
+        <p class="eyebrow">THE FINAL DESTINATION</p>
+        <h1>A little blessing<br>for our journey.</h1>
+        <div class="temple-symbol">🛕</div>
+        <p>Enter with a peaceful heart.</p>
+        <button id="worship" class="gold-btn">ENTER & WORSHIP 🪔</button>
+
+        <div id="finalReveal" class="hidden">
+          <div class="photo-frame">
+            <img src="assets/our-photo.jpg"
+                 alt="Our photograph"
+                 onerror="this.style.display='none'; document.getElementById('photoError').style.display='block'">
+            <p id="photoError" style="display:none">
+              Add your photo as assets/our-photo.jpg
+            </p>
+          </div>
+
+          <h2>भगवद्गीता • A LESSON FOR LIFE</h2>
+
+          <div class="shloka">
+            आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुनः।<br>
+            सुखं वा यदि वा दुःखं स योगी परमो मतः॥
+            <p>Bhagavad Gita 6.32</p>
+            <small>Understanding each other's happiness and sorrow.</small>
+          </div>
+
+          <div class="shloka">
+            अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।
+            <p>Bhagavad Gita 12.13</p>
+            <small>Kindness, friendship and compassion.</small>
+          </div>
+
+          <div class="shloka">
+            कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।
+            <p>Bhagavad Gita 2.47</p>
+            <small>Focus on sincere actions, not just outcomes.</small>
+          </div>
+
+          <div class="final-message">
+            <h2>A PROMISE FROM OMSWI ❤️</h2>
+            <p>
+              I will try my best to understand you 360 degreee evrysecond....
+              please dont say I HATE YOU have thi.....
+              I want to focus on how to better rather than just complicating
+              things and su thase...
+              I know ke vicharvu pade future nu but dont ruin current things yaarrr...
+              fix karrrrrrrr jaldiiiiii.....
+              I loveeee youuuuu JP ❤️
+            </p>
+            <h2>To more journeys, more understanding, more laughter and countless years ahead...</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MESSAGE POPUP -->
+  <div id="messageModal" class="modal hidden">
+    <div class="message-card">
+      <span class="close-symbol">✦</span>
+      <p class="eyebrow">A MESSAGE FROM OMSWI</p>
+      <h2 id="messageTitle"></h2>
+      <p id="messageBody"></p>
+      <button id="messageNext" class="gold-btn">CONTINUE THE JOURNEY →</button>
+    </div>
+  </div>
+
+  <div id="rippleLayer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
